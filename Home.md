@@ -7,7 +7,7 @@ This classes are a layer between your code and tkinter main functions
 
 * **[AppWindow](/MHosein101/py-tkinter-framework/wiki/AppWindow)** <br>
   It is a abstract class and is for making views
-* **TkWindow** <br>
+* **[TkWindow](/MHosein101/py-tkinter-framework/wiki/TkWindow)** <br>
   Main class that work with TK object itself
 * **TkCanvas**<br>
   For drawing shapes
