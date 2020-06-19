@@ -5,7 +5,7 @@ It will help you to organize your codes and write them more readable .
 ## Classes
 This classes are a layer between your code and tkinter main functions
 
-* **AppWindow** <br>
+* **[AppWindow](/wiki/AppWindow)** <br>
   It is a abstract class and is for making views
 * **TkWindow** <br>
   Main class that work with TK object itself
