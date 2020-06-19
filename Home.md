@@ -1,0 +1,21 @@
+# What is py-tkinter-framework for ?
+This is a simple framework for python tkinter .<br>
+It will help you to organize your codes and write them more readable .
+
+## Classes
+This classes are a layer between your code and tkinter main functions
+
+* **AppWindow** <br>
+  It is a abstract class and is for making views
+* **TkWindow** <br>
+  Main class that work with TK object itself
+* **TkCanvas**<br>
+  For drawing shapes
+* **TkAlert**<br>
+  Showing diffrent alerts
+* **TkContainer**<br>
+  Container of other widgets (tkinter Frame)
+* **TkGroup**<br>
+  Group some widgets together with label (tkinter LabelFrame)
+
+You can see complete example in files .
