@@ -27,7 +27,7 @@ and note that this names are optional .
 
 0. **[Structure](/MHosein101/py-tkinter-framework/wiki/Structure)** <br>
    how your project folder looks like
-1. **View**<br>
+1. **[View](/MHosein101/py-tkinter-framework/wiki/View)**<br>
    define every visual items for window here
 2. **Controller** <br>
    control widgets events like click or focus , or menu item click , here
