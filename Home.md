@@ -7,6 +7,8 @@ This classes are a interface between your code and tkinter main functions
 
 * **[TkWindow](/MHosein101/py-tkinter-framework/wiki/TkWindow)** <br>
   Main class that work with TK object itself
+* **[AppWindow](/MHosein101/py-tkinter-framework/wiki/AppWindow)** <br>
+  It is a abstract class and is for making views
 * **[TkCanvas](/MHosein101/py-tkinter-framework/wiki/TkCanvas)**<br>
   For drawing shapes
 * **[TkAlert](/MHosein101/py-tkinter-framework/wiki/TkAlert)**<br>
@@ -15,8 +17,6 @@ This classes are a interface between your code and tkinter main functions
   Container of other widgets (tkinter Frame)
 * **[TkGroup](/MHosein101/py-tkinter-framework/wiki/TkGroup)**<br>
   Group some widgets together with label (tkinter LabelFrame)
-* **[AppWindow](/MHosein101/py-tkinter-framework/wiki/AppWindow)** <br>
-  It is a abstract class and is for making views
 
 \* note : every widget you add from `TkGroup` or `TkContainer` classes , are accessible from main `window` object in view class 
 
