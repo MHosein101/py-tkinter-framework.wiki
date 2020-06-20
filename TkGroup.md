@@ -26,3 +26,38 @@ return count of all widgets that added to this group
 ## Positioning Methods
 
 #### They are same methods in [`TkWindow` Positioning Methods](/MHosein101/py-tkinter-framework/wiki/TkWindow#positioning-methods).
+
+## Example
+```python
+from TkApp import *
+
+class View(AppWindow):
+  _window_props = ("tk app title", (200,50))
+  
+  def setupUi(self, window):
+    edit_data = TkGroup(window, "edit_data", { 
+        "text" : "Edit Data Group" 
+    })
+    edit_data.newLabel("label_111", { 
+        "text" : "Enter New Data" 
+    })
+    edit_data.newInput("new_data_input",{})
+    edit_data.newButton("save_edit", { 
+        "text" : "Save" 
+    })
+
+  def setupPositions(self, window):
+    window.pack("edit_data", {
+      "side" : PyTk.RIGHT ,
+      "fill" : PyTk.BOTH
+    })
+    window.pack("label_111",{}})
+    window.pack("new_data_input",{}})
+    window.pack("save_edit",{}})
+
+  def setupEvents(self, window):
+    pass
+
+  def setupMenu(self, window):
+    return {}
+```
