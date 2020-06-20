@@ -35,3 +35,17 @@ show alert dialog with `Retry` and `Cancel` buttons<br>
 `text` (String) alert body text<br>
 `title` (String) alert window title (Optional)<br>
 return boolean
+
+## Example
+```python
+from TkApp import TkAlert
+
+class Controller:
+    
+    def delete_item(self, event):
+        q = TkAlert.YesNo("Are you sure to delete item", "Deleting")
+        if q:
+            print("Yes")
+        else:
+            print("No")
+```
