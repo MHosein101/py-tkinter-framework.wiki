@@ -25,12 +25,12 @@ and note that this names are optional .
 
 ## How To Start
 
-0. [Structure](/MHosein101/py-tkinter-framework/wiki/Structure) <br>
+0. **[Structure](/MHosein101/py-tkinter-framework/wiki/Structure)** <br>
    how your project folder looks like
-1. View <br>
+1. **View**<br>
    define every visual items for window here
-2. Controller <br>
+2. **Controller** <br>
    control widgets events like click or focus , or menu item click , here
-3. Model <br>
+3. **Model** <br>
    this class is optional but put any code that is responsible for application data operation like create update delete 
    and read
