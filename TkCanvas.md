@@ -37,10 +37,3 @@ draw a text<br>
 `y1` (Int) y axis point<br>
 `text` (String) text to show<br>
 `options` (Dictionary) key value pairs options (Optional)
-
-### `image(x1, y1, image, options)`
-draw a image<br>
-`x1` (Int) x axis point<br>
-`y1` (Int) y axis point<br>
-`image` (String) imahe path (should be svg file)<br>
-`options` (Dictionary) key value pairs options (Optional)
