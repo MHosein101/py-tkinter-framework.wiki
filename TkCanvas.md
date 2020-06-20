@@ -2,9 +2,10 @@
 Help you to draw shapes in window
 
 ## Initialize
-`canvas = TkCanvas(window, name_id)`<br>
+`canvas = TkCanvas(window, name_id, options)`<br>
 `window` (TkWindow) object from TkWindow class<br>
-`name_id` (String) unique string name for accessing
+`name_id` (String) unique string name for accessing<br>
+`options` (Dictionary) key value pairs of options<br>
 
 ## Methods
 
