@@ -1,5 +1,5 @@
 # What is `py-tkinter-framework` for ?
-This is a simple framework for python tkinter .<br>
+This is a simple MVC framework for python tkinter .<br>
 It will help you to organize your codes and write them more readable .
 
 ## Classes
@@ -19,3 +19,16 @@ This classes are a interface between your code and tkinter main functions
   It is a abstract class and is for making views
 
 \* note : every widget you add from `TkGroup` or `TkContainer` classes , are accessible from main `window` object in view class 
+
+now lets take a look at `View` and `Controller` classes
+and note that this names are optional .
+
+## How To Start
+
+1. View <br>
+   define every visual items for window here
+2. Controller <br>
+   control widgets events like click or focus , or menu item click , here
+3. Model <br>
+   this class is optional but put any code that is responsible for application data operation like create update delete 
+   and read
