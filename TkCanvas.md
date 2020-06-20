@@ -38,3 +38,35 @@ draw a text<br>
 `y1` (Int) y axis point<br>
 `text` (String) text to show<br>
 `options` (Dictionary) key value pairs options (Optional)
+
+## Example
+
+```python
+from TkApp import *
+
+class View(AppWindow):
+  _window_props = ("tk app title", (200,50))
+    
+  canvas = None  
+  
+  def setupUi(self, window):
+    self.canvas = TkCanvas(window, "blue_board", {
+      "bg" : "blue"
+    })
+    self.canvas.line((10,10,190,40),{
+      "width" : 3.0 ,
+      "fill" : "white"
+    })
+
+  def setupPositions(self, window):
+    window.pack("blue_board", {
+      "fill" : PyTk.BOTH ,
+      "expand" : PyTk.YES
+    })
+
+  def setupEvents(self, window):
+    pass
+
+  def setupMenu(self, window):
+    return {}
+```
