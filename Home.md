@@ -5,17 +5,15 @@ It will help you to organize your codes and write them more readable .
 ## Classes
 This classes are a layer between your code and tkinter main functions
 
-* **[AppWindow](/MHosein101/py-tkinter-framework/wiki/AppWindow)** <br>
-  It is a abstract class and is for making views
 * **[TkWindow](/MHosein101/py-tkinter-framework/wiki/TkWindow)** <br>
   Main class that work with TK object itself
-* **TkCanvas**<br>
+* **[TkCanvas](/MHosein101/py-tkinter-framework/wiki/TkCanvas)**<br>
   For drawing shapes
-* **TkAlert**<br>
-  Showing diffrent alerts
+* **[TkAlert](/MHosein101/py-tkinter-framework/wiki/TkAlert)**<br>
+  Easier way for showing diffrent alerts
 * **TkContainer**<br>
   Container of other widgets (tkinter Frame)
 * **TkGroup**<br>
   Group some widgets together with label (tkinter LabelFrame)
-
-You can see complete example in files .
+* **[AppWindow](/MHosein101/py-tkinter-framework/wiki/AppWindow)** <br>
+  It is a abstract class and is for making views
