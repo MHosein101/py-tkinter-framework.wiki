@@ -26,3 +26,26 @@ return count of all widgets that added to this container
 ## Positioning Methods
 
 #### They are same methods in [`TkWindow` Positioning Methods](/MHosein101/py-tkinter-framework/wiki/TkWindow#positioning-methods).
+
+## Example
+```python
+from TkApp import *
+
+class View(AppWindow):
+  _window_props = ("tk app title", (200,50))
+  
+  def setupUi(self, window):
+    search_section = TkContainer(window, "search_sec")
+    search_section.newInput("search_box",{ "width" : 100 , "fg" : "red" })
+
+  def setupPositions(self, window):
+    window.pack("search_sec", {
+      "side" : PyTk.BOTTOM
+    })
+
+  def setupEvents(self, window):
+    pass
+
+  def setupMenu(self, window):
+    return {}
+```
