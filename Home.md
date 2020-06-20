@@ -11,9 +11,9 @@ This classes are a layer between your code and tkinter main functions
   For drawing shapes
 * **[TkAlert](/MHosein101/py-tkinter-framework/wiki/TkAlert)**<br>
   Easier way for showing diffrent alerts
-* **TkContainer**<br>
+* **[TkContainer](/MHosein101/py-tkinter-framework/wiki/TkContainer)**<br>
   Container of other widgets (tkinter Frame)
-* **TkGroup**<br>
+* **[TkGroup](/MHosein101/py-tkinter-framework/wiki/TkGroup)**<br>
   Group some widgets together with label (tkinter LabelFrame)
 * **[AppWindow](/MHosein101/py-tkinter-framework/wiki/AppWindow)** <br>
   It is a abstract class and is for making views
