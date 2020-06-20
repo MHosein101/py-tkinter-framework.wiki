@@ -18,7 +18,8 @@ This classes are a interface between your code and tkinter main functions
 * **[TkGroup](/MHosein101/py-tkinter-framework/wiki/TkGroup)**<br>
   Group some widgets together with label (tkinter LabelFrame)
 
-\* note : every widget you add from `TkGroup` or `TkContainer` classes , are accessible from main `window` object in view class 
+\* note : every widget you add from `TkGroup` or `TkContainer` classes , are accessible from main `window` object in view class <br>
+\* and you can access `tkinter` module as **`PyTk`** when you import `TkApp` package
 
 now lets take a look at `View` and `Controller` classes
 and note that this names are optional .
