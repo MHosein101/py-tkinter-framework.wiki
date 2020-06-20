@@ -21,17 +21,17 @@ show error alert<br>
 ### `TkAlert.YesNo(text, title)`
 show alert dialog with `Yes` and `No` buttons<br>
 `text` (String) alert body text<br>
-`title` (String) alert windiw title (Optional)<br>
+`title` (String) alert window title (Optional)<br>
 return boolean
 
 ### `TkAlert.OkCancel(text, title)`
 show alert dialog with `Ok` and `Cancel` buttons<br>
 `text` (String) alert body text<br>
-`title` (String) alert windiw title (Optional)<br>
+`title` (String) alert window title (Optional)<br>
 return boolean
 
 ### `TkAlert.RetryCancel(text, title)`
 show alert dialog with `Retry` and `Cancel` buttons<br>
 `text` (String) alert body text<br>
-`title` (String) alert windiw title (Optional)<br>
+`title` (String) alert window title (Optional)<br>
 return boolean
