@@ -35,5 +35,5 @@ and note that this names are optional .
    this class is optional but put any code that is responsible for application data operation like create update delete 
    and read<br>
    **I have no idea about how to write models , its on your own**
-4. [Start Application](/MHosein101/py-tkinter-framework/wiki/Startup)
+4. **[Start Application](/MHosein101/py-tkinter-framework/wiki/Startup)** <br>
    finall step is to show first window of app to user
