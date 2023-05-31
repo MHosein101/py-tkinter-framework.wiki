@@ -1,6 +1,5 @@
 # What is `py-tkinter-framework` for ?
-This is a simple MVC framework for python tkinter .<br>
-It will help you to organize your codes and write them more readable .
+Simple MVC based structure to use python tkinter library as more readable and cleaner way
 
 ## Classes
 This classes are a interface between your code and tkinter main functions
@@ -22,19 +21,16 @@ This classes are a interface between your code and tkinter main functions
 \* and you can access `tkinter` module as **`PyTk`** when you import `TkApp` package
 
 now lets take a look at `View` and `Controller` classes
-and note that this names are optional .
 
 ## How To Start
 
 0. **[Structure](/MHosein101/py-tkinter-framework/wiki/Structure)** <br>
-   how your project folder looks like
+   how your project folder should look like
 1. **[View](/MHosein101/py-tkinter-framework/wiki/View)**<br>
    define every visual items for window here
 2. **[Controller](/MHosein101/py-tkinter-framework/wiki/Controller)** <br>
-   control widgets events like click or focus , or menu item click , here
+   windows's widgets event handlers like click or focus , or menu item click
 3. **Model** <br>
-   this class is optional but put any code that is responsible for application data operation like create update delete 
-   and read<br>
-   **I have no idea about how to write models , its on your own**
+   this is where you work with database and your data collections, and it's up to you to write it however you want
 4. **[Start Application](/MHosein101/py-tkinter-framework/wiki/Startup)** <br>
    finall step is to show first window of app to user
