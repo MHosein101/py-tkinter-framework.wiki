@@ -44,4 +44,8 @@ also you can have more files in this folder and encapsulate the exported classes
 ```python
 from UsersList.View import View
 from UsersList.Contoller import Controller
+
+# Create window
+def run():
+    View(Controller)
 ```
