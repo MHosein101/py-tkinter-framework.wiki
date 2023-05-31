@@ -7,9 +7,9 @@ make an instance from View class and give Controller class as constructor parame
 ```python
 import MainWindow
 
-MainWindow.View(MainWindow.Controller)
+MainWindow.run()
 ```
-or for checking some conditions
+or to check some conditions
 
 ```python
 import LoginWindow
@@ -17,9 +17,8 @@ import MainWindow
 import UserData
 
 if UserData.isLogin():
-    MainWindow.View(MainWindow.Controller)
+    MainWindow.run()
 else:
-    LoginWindow.View(LoginWindow.Controller)
+    LoginWindow.run()
 ```
-run `app.py` <br>
-and ENJOY making apps :)
+run `app.py`
